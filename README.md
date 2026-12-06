@@ -98,5 +98,5 @@ The Ziva entry on the Godot Asset Library (asset 4879) is a separate installer, 
 
 - Documentation: https://ziva.sh/docs
 - Bug reports: https://github.com/ziva-sh/ziva-agent-plugin-godot/issues
-- Discord: https://ziva.sh/discord
+- Ziva Discord - Godot AI agent community: https://discord.gg/hFAdBdmWxV (server page: https://discord.com/servers/ziva-sh-1446999654179934231)
 - Email: hello@ziva.sh
