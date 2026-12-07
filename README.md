@@ -27,7 +27,7 @@ This repository hosts Ziva's compiled releases and public issue tracker. It cont
 - **Build several parts at once (Parallel mode, Pro and Ultra):** several AI agents build parts of one request at the same time, each on its own copy of your project in a background Godot editor. Each finished part comes with a video of Ziva playing it, what changed and its playtest checks. It uses much more plan usage than a normal chat.
 - **Share your game:** exports it for the web and publishes it to a play.ziva.sh link (every plan).
 - **Add online multiplayer, saved room data or game analytics (Pro and Ultra):** hosted services for Godot games, with no server of your own.
-- **Make devlog videos (Pro and Ultra):** records game runs while you build and cuts them into 10-15 second vertical videos.
+- **Make devlog videos:** records game runs while you build and cuts them into 10-15 second vertical videos.
 
 Ziva also searches the web when a question needs it (Pro and Ultra), reads replies aloud, follows your AGENTS.md instructions, memories, skills, custom commands and subagents, and can use tools from MCP servers you configure.
 
@@ -56,7 +56,7 @@ Ziva includes a local MCP server, `ziva-godot`. Claude Code, Codex, Cursor and o
 | --- | --- | --- | --- |
 | Hobby | Free | $3 to start | 50 free Ziva Baby messages a day, your own Claude or ChatGPT subscription, all core features, no credit card |
 | Basic | $20/month | $60 a month | More usage, priority support |
-| Pro | $50/month | $150 a month | Ziva Genius, Sonnet and Opus, Playtest Agent, Parallel mode, web search, devlog videos |
+| Pro | $50/month | $150 a month | Ziva Genius, Sonnet and Opus, Playtest Agent, Parallel mode, web search |
 | Ultra | $200/month | $600 a month | Everything in Pro |
 
 Annual billing saves 17%. Enterprise has custom pricing and covers Ziva for Unity, plus Unreal Engine and Isaac Sim pilots: https://ziva.sh/enterprise. Current prices and limits: https://ziva.sh/pricing

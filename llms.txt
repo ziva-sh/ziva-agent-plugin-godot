@@ -18,7 +18,7 @@ by turn. Ziva supports Godot 4.2 and later on Windows, macOS, and Linux.
 - Adds online multiplayer through Ziva's hosted relay with Godot's built-in WebSocketMultiplayerPeer, no server to run or port to forward, in desktop and web exports (Pro and Ultra; up to 32 connections per room; no lobby or matchmaking service)
 - Exports a Godot game for the web and publishes it to a play.ziva.sh link from the chat menu (Share Web build, every plan; up to 300 MB; unlisted preview, then public on play.ziva.sh; no C# web export, a Godot 4 limit)
 - Makes 3D models (Pro and Ultra): builds simple models in Blender and saves a .blend that Godot imports, or generates a textured .glb with AI from a prompt or concept image and can rig and animate characters
-- Records game runs while you build and turns them into 10-15 second vertical devlog videos with captions (Pro and Ultra)
+- Records game runs while you build and turns them into 10-15 second vertical devlog videos with captions
 - Supports Ziva-hosted models and local Ollama or LM Studio models
 - Uses your existing Claude Pro or Max, or ChatGPT Plus or Pro, subscription inside Ziva by signing in from Ziva's settings, with no API key, on every plan including free Hobby
 - Exposes local Godot tools to Claude Code, Codex, Cursor, OpenCode, and other MCP clients
