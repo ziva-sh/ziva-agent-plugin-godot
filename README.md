@@ -35,6 +35,7 @@ Ziva also searches the web when a question needs it (Pro and Ultra), reads repli
 
 - Godot 4.2 or later. For C#, the .NET version of Godot and the .NET SDK.
 - Windows (x64, ARM64), macOS 13 or newer (Universal build), or Linux (x64, ARM64).
+- Android: Godot's Android editor (the Godot Engine 4 app) on a 64-bit phone or tablet with Android 10 or later. Install Ziva from the editor's Asset Store tab. Parallel mode, the Playtest Agent, Share Web build and Devlog videos need a computer. Guide: https://ziva.sh/docs/android
 - An internet connection for AI features.
 - Installing needs no account or paid plan. You sign in to Ziva in its panel to use it; the free Hobby plan works.
 
