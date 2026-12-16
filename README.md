@@ -60,7 +60,7 @@ Ziva includes a local MCP server, `ziva-godot`. Claude Code, Codex, Cursor and o
 | Pro | $50/month | $150 a month | Ziva Genius, Sonnet and Opus, Playtest Agent, Parallel mode, web search |
 | Ultra | $200/month | $600 a month | Everything in Pro |
 
-Annual billing saves 17%. Enterprise has custom pricing and covers Ziva for Unity, plus Unreal Engine and Isaac Sim pilots: https://ziva.sh/enterprise. Current prices and limits: https://ziva.sh/pricing
+Annual billing saves 17%. Enterprise pricing is custom: https://ziva.sh/enterprise. Current prices and limits: https://ziva.sh/pricing
 
 ## Install
 
