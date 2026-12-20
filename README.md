@@ -55,7 +55,7 @@ Ziva includes a local MCP server, `ziva-godot`. Claude Code, Codex, Cursor and o
 
 | Plan | Price | Included AI usage | Adds |
 | --- | --- | --- | --- |
-| Hobby | Free | $3 to start | 50 free Ziva Baby messages a day, your own Claude or ChatGPT subscription, all core features, no credit card |
+| Hobby | Free | $3 to start | Free daily Ziva Baby messages, your own Claude or ChatGPT subscription, all core features, no credit card |
 | Basic | $20/month | $60 a month | More usage, priority support |
 | Pro | $50/month | $150 a month | Ziva Genius, Sonnet and Opus, Playtest Agent, Parallel mode, web search |
 | Ultra | $200/month | $600 a month | Everything in Pro |
