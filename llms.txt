@@ -23,9 +23,7 @@ by turn. Ziva supports Godot 4.2 and later on Windows, macOS, and Linux.
 - Uses your existing Claude Pro or Max, or ChatGPT Plus or Pro, subscription inside Ziva by signing in from Ziva's settings, with no API key, on every plan including free Hobby
 - Exposes local Godot tools to Claude Code, Codex, Cursor, OpenCode, and other MCP clients
 
-Godot is self-serve; Unity is in beta through enterprise engagements, and Unreal Engine or custom-engine
-work is scoped with each studio. Ziva Publishing is gathering interest rather than offering a
-generally available publishing service.
+Ziva Publishing is gathering interest rather than offering a generally available publishing service.
 
 ## Start here
 
