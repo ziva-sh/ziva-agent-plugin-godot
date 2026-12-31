@@ -26,7 +26,7 @@ This repository hosts Ziva's compiled releases and public issue tracker. It cont
 - **Make sprites, tiles, sound effects and music:** sprites, tiles, backgrounds and pixel art on every plan; game sound effects and music on Pro and Ultra; all saved in your project. On Pro and Ultra, 3D models too: simple models built in Blender and saved as a .blend, or a textured .glb made with AI for characters and creatures, which Ziva can rig and animate.
 - **Build several parts at once (Parallel mode, Pro and Ultra):** several AI agents build parts of one request at the same time, each on its own copy of your project in a background Godot editor. Each finished part comes with a video of Ziva playing it, what changed and its playtest checks. It uses much more plan usage than a normal chat.
 - **Share your game:** exports it for the web and publishes it to a play.ziva.sh link (every plan).
-- **Add online multiplayer, saved room data or game analytics (Pro and Ultra):** hosted services for Godot games, with no server of your own.
+- **Add online multiplayer:** hosted rooms for your Godot game, with no server of your own. On Hobby and Basic, one room at a time for up to 4 players, 10 hours a month (Ziva 3.4.7 or later). Larger rooms, saved room data and game analytics are on Pro and Ultra.
 - **Make devlog videos:** records game runs while you build and, when you ask, makes Shorts, narrated update videos and trailers from them, with music and captions.
 
 Ziva also searches the web when a question needs it (Pro and Ultra), reads replies aloud, follows your AGENTS.md instructions, memories, skills, custom commands and subagents, and can use tools from MCP servers you configure.
@@ -35,7 +35,7 @@ Ziva also searches the web when a question needs it (Pro and Ultra), reads repli
 
 - Godot 4.2 or later. For C#, the .NET version of Godot and the .NET SDK.
 - Windows (x64, ARM64), macOS 13 or newer (Universal build), or Linux (x64, ARM64).
-- Android: Godot's Android editor (the Godot Engine 4 app) on a 64-bit phone or tablet with Android 10 or later. Install Ziva from the editor's Asset Store tab. Parallel mode, the Playtest Agent, Share Web build and Devlog videos need a computer. Guide: https://ziva.sh/docs/android
+- Android: Godot 4.7 or 4.8 for Android (the Godot Engine 4 app) on a 64-bit phone or tablet with Android 10 or later. Install Ziva from the editor's Asset Store tab. Parallel mode, the Playtest Agent, Share Web build and Devlog videos need a computer. Guide: https://ziva.sh/docs/android
 - An internet connection for AI features.
 - Installing needs no account or paid plan. You sign in to Ziva in its panel to use it; the free Hobby plan works.
 
@@ -80,6 +80,8 @@ Close your project in Godot first.
   ```
 
 The installer asks for an existing project or a new one, downloads Ziva (and Godot if needed) and opens the project with the Ziva panel. Sign in there.
+
+The installer's source code is public, with a list of what it changes on your computer and the result of a daily install test: https://github.com/ziva-sh/ziva-agent-plugin-installer
 
 Manual install: download the plugin zip for your platform from https://github.com/ziva-sh/ziva-agent-plugin-godot/releases/latest or https://ziva.sh/download. With Godot closed, extract it and copy the `addons/ziva_agent` folder into your project's `addons` folder, beside `project.godot`, so that `addons/ziva_agent/ziva_agent.gdextension` exists. Reopen the project. The first time each new version opens, Ziva downloads its tools for your computer (about 70-200 MB).
 
